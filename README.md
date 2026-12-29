@@ -1,4 +1,4 @@
-# RiskLens: Credit Risk Analysis & Predictive Modeling
+# Credit Risk Analysis & Predictive Modeling
 📌 Project Overview
 RiskLens is an end-to-end data analytics and machine learning project focused on understanding and predicting the factors that contribute to loan defaults. Using a dataset of over 255,000 loan records, this project applies exploratory data analysis (EDA), customer segmentation, and robust machine learning algorithms (including an optimized XGBoost pipeline) to accurately identify high-risk borrowers and generate actionable business insights for credit risk assessment.
 
