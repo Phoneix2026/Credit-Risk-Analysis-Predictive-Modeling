@@ -110,7 +110,4 @@ Develop a Power BI dashboard for executive reporting on aggregate portfolio risk
 
 Integrate MLflow for model tracking and lifecycle management.
 
-👨‍💻 Author
-Ayush Sharma
 
-If you found this project useful, feel free to ⭐ the repository!
